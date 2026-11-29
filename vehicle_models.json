@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 22,
-  "updatedAt": "2026-11-21",
+  "dataVersion": 23,
+  "updatedAt": "2026-11-29",
   "models": [
     {
       "brand": "Citroën",
@@ -90,6 +90,14 @@
       "vehicleType": "Electric",
       "nominalBatteryCapacityKwh": 73.0,
       "tankCapacityLiters": null
+    },
+    {
+      "brand": "Citroën",
+      "modelCode": "VR7NCHNS",
+      "model": "C5 X",
+      "vehicleType": "Thermic",
+      "nominalBatteryCapacityKwh": null,
+      "tankCapacityLiters": 53.0
     },
     {
       "brand": "Citroën",
