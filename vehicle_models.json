@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 23,
-  "updatedAt": "2026-11-29",
+  "dataVersion": 24,
+  "updatedAt": "2026-11-30",
   "models": [
     {
       "brand": "Citroën",
@@ -90,6 +90,14 @@
       "vehicleType": "Electric",
       "nominalBatteryCapacityKwh": 73.0,
       "tankCapacityLiters": null
+    },
+    {
+      "brand": "Citroën",
+      "modelCode": "VR7KAHP",
+      "model": "C5 Aircross II",
+      "vehicleType": "Thermic",
+      "nominalBatteryCapacityKwh": null,
+      "tankCapacityLiters": 53.0
     },
     {
       "brand": "Citroën",
