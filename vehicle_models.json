@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 25,
-  "updatedAt": "2026-12-03",
+  "dataVersion": 26,
+  "updatedAt": "2026-12-10",
   "models": [
     {
       "brand": "Citroën",
@@ -337,6 +337,14 @@
       "model": "4",
       "vehicleType": "Electric",
       "nominalBatteryCapacityKwh": 54.0,
+      "tankCapacityLiters": null
+    }
+    {
+      "brand": "DS",
+      "modelCode": "UJZKX",
+      "model": "3 Crossback e-tense",
+      "vehicleType": "Electric",
+      "nominalBatteryCapacityKwh": 50.0,
       "tankCapacityLiters": null
     }
   ]
