@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 26,
+  "dataVersion": 27,
   "updatedAt": "2026-12-10",
   "models": [
     {
@@ -133,11 +133,19 @@
     },
     {
       "brand": "Citroën",
-      "modelCode": "KBDGK",
+      "modelCode": "VR7A4DGZ",
       "model": "C5 Aircross Plug-in Hybrid",
       "vehicleType": "Hybrid",
       "nominalBatteryCapacityKwh": 13.2,
       "tankCapacityLiters": 43.0
+    },
+    {
+      "brand": "Citroën",
+      "modelCode": "VR7KBDGK",
+      "model": "C5 Aircross Plug-in Hybrid",
+      "vehicleType": "Hybrid",
+      "nominalBatteryCapacityKwh": 21.0,
+      "tankCapacityLiters": 55.0
     },
     {
       "brand": "Citroën",
@@ -338,7 +346,7 @@
       "vehicleType": "Electric",
       "nominalBatteryCapacityKwh": 54.0,
       "tankCapacityLiters": null
-    }
+    },
     {
       "brand": "DS",
       "modelCode": "UJZKX",
