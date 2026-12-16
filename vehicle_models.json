@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 27,
-  "updatedAt": "2026-12-10",
+  "dataVersion": 28,
+  "updatedAt": "2026-12-16",
   "models": [
     {
       "brand": "Citroën",
@@ -195,6 +195,14 @@
       "nominalBatteryCapacityKwh": 13.2,
       "tankCapacityLiters": 43.0
     },
+    {
+    "brand": "Peugeot",
+    "modelCode": "VR3M45GB",
+    "model": "3008 Hybrid4",
+    "vehicleType": "Hybrid",
+    "nominalBatteryCapacityKwh": 13.0,
+    "tankCapacityLiters": 45.0
+  },
     {
       "brand": "Peugeot",
       "modelCode": "KBDG",
