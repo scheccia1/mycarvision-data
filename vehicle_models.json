@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 28,
-  "updatedAt": "2026-12-16",
+  "dataVersion": 29,
+  "updatedAt": "2026-12-17",
   "models": [
     {
       "brand": "Citroën",
@@ -274,6 +274,14 @@
       "vehicleType": "Thermic",
       "nominalBatteryCapacityKwh": null,
       "tankCapacityLiters": 40.0
+    },
+    {
+      "brand": "Opel",
+      "modelCode": "VXKFMZKW",
+      "model": "Astra Electric Ultimate",
+      "vehicleType": "Electric",
+      "nominalBatteryCapacityKwh": 54.0,
+      "tankCapacityLiters": null
     },
     {
       "brand": "Opel",
