@@ -189,6 +189,14 @@
     },
     {
       "brand": "Peugeot",
+      "modelCode": "VR3VTZKU",
+      "model": "e-Expert",
+      "vehicleType": "Electric",
+      "nominalBatteryCapacityKwh": 75.0,
+      "tankCapacityLiters": null
+    },
+    {
+      "brand": "Peugeot",
       "modelCode": "M4DG",
       "model": "3008 Hybrid",
       "vehicleType": "Hybrid",
