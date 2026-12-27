@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 30,
-  "updatedAt": "2026-12-18",
+  "dataVersion": 31,
+  "updatedAt": "2026-12-27",
   "models": [
     {
       "brand": "Citroën",
@@ -98,6 +98,14 @@
       "vehicleType": "MildHybrid",
       "nominalBatteryCapacityKwh": null,
       "tankCapacityLiters": 55.0
+    },
+    {
+      "brand": "Citroën",
+      "modelCode": "VR7NDDGY",
+      "model": "C5 X",
+      "vehicleType": "Hybrid",
+      "nominalBatteryCapacityKwh": 12.4,
+      "tankCapacityLiters": 40.0
     },
     {
       "brand": "Citroën",
@@ -274,6 +282,14 @@
       "vehicleType": "Electric",
       "nominalBatteryCapacityKwh": 54.0,
       "tankCapacityLiters": null
+    },
+    {
+      "brand": "Opel",
+      "modelCode": "VXKFPHNS",
+      "model": "Astra L",
+      "vehicleType": "Thermic",
+      "nominalBatteryCapacityKwh": null,
+      "tankCapacityLiters": 50.0
     },
     {
       "brand": "Opel",
