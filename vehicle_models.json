@@ -357,6 +357,14 @@
     },
     {
       "brand": "Opel",
+      "modelCode": "EBYHZ",
+      "model": "Combo Life",
+      "vehicleType": "Thermic",
+      "nominalBatteryCapacityKwh": null,
+      "tankCapacityLiters": 53.0
+    },
+    {
+      "brand": "Opel",
       "modelCode": "Z45G",
       "model": "Grandland X Plug-in Hybrid",
       "vehicleType": "Hybrid",
